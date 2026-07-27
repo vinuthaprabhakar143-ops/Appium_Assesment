@@ -4,7 +4,7 @@
          http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.automation</groupId>
-  <artifactId>JavaMavenAutomation</artifactId>
+  <artifactId>Appium_Assesment</artifactId>
   <version>1.0</version>
   <properties>
     <maven.compiler.source>17</maven.compiler.source>
